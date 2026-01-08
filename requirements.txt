@@ -1,0 +1,15 @@
+﻿numpy
+pandas
+pyarrow
+scikit-learn
+joblib
+xgboost
+fastapi
+uvicorn
+pytest
+zarr
+python-multipart
+statsmodels
+tensorflow
+shap
+pydantic

@@ -1,0 +1,5 @@
+Bangalore (Plateau)       | DEM:   672.3 | Depth:  -0.32 | Risk:  0.01
+Guwahati (Floodplain)     | DEM:   120.8 | Depth:  -0.11 | Risk:  0.03
+Patna (Ganga Basin)       | DEM:   134.9 | Depth:   1.76 | Risk:  0.49
+Mumbai (Coast)            | DEM:   813.9 | Depth:  -0.27 | Risk:  0.01
+Ladakh (Mountain)         | DEM:  2550.0 | Depth:  -0.41 | Risk:  0.00

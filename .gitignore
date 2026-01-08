@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+.env
+
+# Data & models
+data/
+artifacts/
+*.parquet
+*.zarr
+*.joblib
+*.h5
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
